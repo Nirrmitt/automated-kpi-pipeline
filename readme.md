@@ -14,9 +14,10 @@ Manual KPI tracking from PDFs, emails, and operational reports is error-prone an
 -  **Result**: Eliminates manual data entry, enables self-service analytics, and provides audit-ready metric lineage.
 
 ##  Architecture
-[Raw PDFs/TXT] → Ingestion Layer → Extraction Engine (Regex + Pydantic) → SQLAlchemy Storage → CSV Export → Streamlit + Plotly Dashboard
+```[Raw PDFs/TXT] → Ingestion Layer → Extraction Engine (Regex + Pydantic) → SQLAlchemy Storage → CSV Export → Streamlit + Plotly Dashboard
 ↑ ↑ ↑ ↑
 File Scanner Type/Range Validation Idempotent Upserts Cached Cross-Filtered UI
+```
 
 
 ## 🛠️ Tech Stack
