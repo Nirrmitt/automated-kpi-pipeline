@@ -1,0 +1,25 @@
+langchain>=0.3.0
+langchain-openai>=0.2.0
+pydantic>=2.0
+pandas>=2.2.0
+sqlalchemy>=2.0.0
+pdfplumber>=0.11.0
+python-dotenv>=1.0.0
+rich>=13.0.0
+streamlit>=1.30.0
+altair>=5.2.0
+plotly>=5.18.0
+streamlit>=1.35.0
+pandas>=2.0.0
+plotly>=5.20.0
+
+# Pipeline / data processing (optional but recommended)
+numpy>=1.26.0          # numerical operations
+python-dateutil>=2.8.2 # robust date parsing (usually bundled with pandas)
+openpyxl>=3.1.0        # read/write Excel source reports
+pdfplumber>=0.10.0     # extract KPIs from PDF reports
+SQLAlchemy>=2.0.0      # DB abstraction layer (if using kpi_metrics.db)
+
+# Dev / testing
+pytest>=8.0.0
+

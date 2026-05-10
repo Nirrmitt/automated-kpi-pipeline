@@ -1,0 +1,2 @@
+source_file,report_date,revenue_usd,churn_rate_pct,nps_score,ingested_at
+sample_kpi_report.txt,2024-09-30,1245000.0,4.2,0,2026-05-08T12:02:15.674300
